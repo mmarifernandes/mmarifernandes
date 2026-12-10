@@ -2,11 +2,6 @@
 
 I'm Marina, a **Full Stack Developer** with a technical degree in Web Development (IFRS) and an Information Systems undergraduate at FURG.
 
-- 💻 I build end-to-end web applications: React interfaces, Node.js APIs and PostgreSQL databases
-- 📡 Experience with IoT device integration via MQTT and geographic data visualization
-- 🎓 Wrapping up my final thesis project, built with TypeScript
-- 🎯 Open to Full Stack Developer opportunities
-
 ![status](https://img.shields.io/badge/status-open%20to%20work-brightgreen)
 ![focus](https://img.shields.io/badge/focus-full%20stack-blue)
 ![coding](https://img.shields.io/badge/coding-React%20%7C%20Node.js%20%7C%20TypeScript-blue)
